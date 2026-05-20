@@ -1,5 +1,64 @@
-#lintings .listing img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+#listings .listing-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+#listings .listing-title {
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+#listings .listing-price {
+  color: #e31c5f;
+  font-size: 1.1rem;
+}
+
+#listings .listing-description {
+  font-size: 0.875rem;
+  color: #555;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+#listings .amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+#listings .amenity-badge {
+  font-size: 0.7rem;
+  font-weight: 400;
+}
+
+#listings .host-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #eee;
+}
+
+#listings .host-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#listings .host-name {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.listings-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
 }
